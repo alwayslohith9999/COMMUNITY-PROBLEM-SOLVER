@@ -1,0 +1,16 @@
+{
+  "name": "community-opus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Community Problem Solver — MERN stack platform to report, discuss, vote and track local community issues.",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "concurrently -k -n SERVER,CLIENT -c blue,magenta \"npm:dev:server\" \"npm:dev:client\"",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
